@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Snizhana Sen 👋
 
-<!--
-**Snizhana-sen/Snizhana-sen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Data Analyst**
 
-Here are some ideas to get you started:
+I work with data using SQL, Excel, Google Sheets, PostgreSQL and Tableau. I enjoy exploring datasets, identifying patterns and turning data into meaningful business insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+- **SQL:** JOINs, subqueries, aggregate and window functions
+- **Databases:** PostgreSQL, DBeaver
+- **Spreadsheets:** Excel, Google Sheets
+- **Visualization:** Tableau
+- **Analytics:** Data cleaning, data quality checks, business analysis, dashboards
+
+### Projects
+- **Maven Toy Store — E-commerce Data Analysis**  
+  SQL, PostgreSQL, Tableau — sales, customer, product and website performance analysis.
+
+- **Retail Sales & Customer Analysis**  
+  Google Sheets — data cleaning, pivot tables and interactive dashboard.
+
+### Currently
+Building my Data Analytics portfolio and looking for Junior Data Analyst opportunities.
+
+### Contact
+- Email: fmsnizok@icloud.com
